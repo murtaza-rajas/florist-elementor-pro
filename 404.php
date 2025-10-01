@@ -1,0 +1,1 @@
+<?php get_header(); ?><h1><?php _e('Oops! That page can’t be found.','florist-elementor-pro'); ?></h1><?php get_search_form(); ?><?php get_footer(); ?>
